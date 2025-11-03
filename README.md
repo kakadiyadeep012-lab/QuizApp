@@ -14,3 +14,4 @@ Quiz App built with Spring Boot — A simple web-based quiz application allowing
 - Spring Boot 3.x (Spring Web, Spring Data JPA)  
 - MySQL (or any JDBC-compatible database)  
 - Maven
+# QuizApp
